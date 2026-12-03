@@ -1,0 +1,4 @@
+1	EventMesh: Kafka fundamentals and producers
+2	EventMesh: consumers and consumer groups
+3	EventMesh: retries, idempotency, and DLQ
+4	EventMesh: failure testing and monitoring
