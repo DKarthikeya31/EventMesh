@@ -58,7 +58,7 @@ EventMesh addresses this problem through asynchronous event processing and indep
 ## 4. Technology Stack
 
 | Category | Technology |
-|---|---|
+ |---|---|
 | Language | Java |
 | Framework | Spring Boot |
 | Messaging | Apache Kafka |
