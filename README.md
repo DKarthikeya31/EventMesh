@@ -12,7 +12,7 @@ Processing all these operations synchronously can increase response times and cr
 
 EventMesh demonstrates how event streaming enables independent services to communicate through durable event streams.
 
-## 2. PS
+## 2. Problem Statement
 
 Traditional synchronous communication creates dependencies between services.
 
