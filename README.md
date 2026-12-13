@@ -1,4 +1,4 @@
-# EventMesh: Distributed Order Event Processing System
+# EventMesh: Distributed Order Event Processing Systems
 
 > A Distributed event processing platform built using Apache Kafka and Java to demonstrate asynchronous communication, event-driven architecture, reliable message processing, and fault recovery.
 
